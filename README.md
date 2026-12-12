@@ -24,7 +24,7 @@ To create a 3D assembly model of a Plummer Block using Autodesk Fusion 360 by de
 ## Output
 <img width="1918" height="892" alt="plummer block" src="https://github.com/user-attachments/assets/010763bc-93f2-43d5-b50a-5d0f5837de22" />
 
-https://a360.co/4CUGrzF
+
 
 ## Result
 The 3D model of the Plummer Block was successfully designed and assembled using Autodesk Fusion 360.
